@@ -10,10 +10,10 @@ Aquí van **tus** soluciones de la práctica de clase. El enunciado está en `cl
 | 1 | E01–E04 | Completados y explicados | Subido |
 | 2 | E05–E08 | Completados y explicados | Subido |
 | 3 | E09–E11 | Completados y explicados | Subido |
-| 4 | E12–E14 | Completados y explicados | Local (pendiente push) |
-| 5 | E15 | Pendiente | — |
+| 4 | E12–E14 | Completados y explicados | Subido |
+| 5 | E15 | Completado y explicado | Subido |
 
-**Total:** 14 / 15 · Siguiente: Ejercicio 15 (integración)
+**Total:** 15 / 15 · Laboratorio TechStore cerrado
 
 Detalle de progreso y preferencias: `memory-bank/progress.md`.
 
@@ -35,7 +35,7 @@ practica-clase2/
 ├── ejercicio-12/   CalcularSubtotal.java
 ├── ejercicio-13/   CalcularDescuentoTotal.java
 ├── ejercicio-14/   ValidadorCompra.java
-├── ejercicio-15/   …
+├── ejercicio-15/   SistemaVentasTechStore.java
 └── ...
 ```
 
